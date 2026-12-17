@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T13:17:06Z",
+    "generated_at": "2026-12-17T08:12:08Z",
     "methodology_version": "v0.1.0",
-    "btc_price_usd": 43872.0,
-    "btc_price_eur": 40981.0,
+    "btc_price_usd": 45022.0,
+    "btc_price_eur": 42164.0,
     "total_btc_supply": 19850000
   },
   "sovereigns": [
@@ -47,8 +47,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 14258400000.0,
-        "eur_value": 13318825000.0,
+        "usd_value": 14632150000.0,
+        "eur_value": 13703300000.0,
         "pct_of_supply": 1.6373
       }
     },
@@ -80,8 +80,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 331891680.0,
-        "eur_value": 310021265.0,
+        "usd_value": 340591430.0,
+        "eur_value": 318970660.0,
         "pct_of_supply": 0.0381
       }
     },
@@ -114,8 +114,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 160308288.0,
-        "eur_value": 149744574.0,
+        "usd_value": 164510388.0,
+        "eur_value": 154067256.0,
         "pct_of_supply": 0.0184
       }
     },
@@ -147,8 +147,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 3948480.0,
-        "eur_value": 3688290.0,
+        "usd_value": 4051980.0,
+        "eur_value": 3794760.0,
         "pct_of_supply": 0.0005
       }
     },
@@ -297,8 +297,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 2033511072.0,
-        "eur_value": 1899510331.0,
+        "usd_value": 2086814722.0,
+        "eur_value": 1954343564.0,
         "pct_of_supply": 0.2335
       }
     },
@@ -325,8 +325,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 2676192000.0,
-        "eur_value": 2499841000.0,
+        "usd_value": 2746342000.0,
+        "eur_value": 2572004000.0,
         "pct_of_supply": 0.3073
       }
     },
@@ -353,8 +353,8 @@
         }
       ],
       "_derived": {
-        "usd_value": 8335680000.0,
-        "eur_value": 7786390000.0,
+        "usd_value": 8554180000.0,
+        "eur_value": 8011160000.0,
         "pct_of_supply": 0.9572
       }
     }
