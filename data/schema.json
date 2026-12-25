@@ -31,7 +31,7 @@
         },
         "total_btc_supply": {
           "type": "number",
-          "description": "Approximate current circulating BTC supply used for percent-of-supply calculations."
+          "description": "Estimate of the coins issued so far, from the date and the issue rule, to the nearest thousand; used for percent-of-supply calculations."
         }
       }
     },
@@ -89,7 +89,7 @@
         "source_quality": {
           "type": "string",
           "enum": ["primary", "secondary"],
-          "description": "Provenance grade of this row, DERIVED from `sources[].type`: `primary` iff at least one cited source is `type: \"primary\"`, otherwise `secondary`. Computed by scripts/update_prices.py on every refresh and recomputed by the API on every response — do not hand-edit, an asserted value will be overwritten. To make a row read `primary`, cite a primary source."
+          "description": "Provenance grade of this row, DERIVED from `sources[].type`: `primary` iff at least one cited source is `type: \"primary\"`, otherwise `secondary`. Computed by scripts/update.py on every refresh — do not hand-edit, an asserted value will be overwritten. To make a row read `primary`, cite a primary source."
         },
         "sources": {
           "type": "array",

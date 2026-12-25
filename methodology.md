@@ -38,9 +38,9 @@ Each entry has one canonical `status` field:
 | `strategic_reserve` | Held under an explicit strategic-reserve framework (executive order, statute, treasury mandate). Example: El Salvador. |
 | `seized_held` | Held by a state agency as a result of seizure or forfeiture, not transferred to treasury, no public strategic-reserve framework. Example: United States, UK, Ireland, Finland. |
 | `held_outside_reserves` | Bought by a state body, kept outside the official reserves. Example: the test portfolio of the Czech National Bank. |
-| `announced_not_yet_held` | Government has publicly announced creation of a reserve but holdings are not yet publicly verified or are de minimis. Example: Pakistan (2026). |
-| `legislation_proposed` | A bill or formal legislative proposal exists in a national legislature but has not yet been enacted. Example: Brazil RESBit (Feb 2026). |
-| `exploring` | Central bank or treasury has publicly discussed or studied a reserve but no legislation is filed. Example: Czech CNB (April 2025 governor remarks). |
+| `announced_not_yet_held` | Government has publicly announced creation of a reserve but holdings are not yet publicly verified or are de minimis. Example: Pakistan (announced in May 2025). |
+| `legislation_proposed` | A bill or formal legislative proposal exists in a national legislature but has not yet been enacted. Example: Brazil, bill PL 4501/2024 (filed on 25 November 2024). |
+| `exploring` | Central bank or treasury has publicly discussed or studied a reserve but no legislation is filed. Example: the Czech National Bank, until it bought its test portfolio in November 2025. |
 | `divested` | Previously held but materially reduced or fully sold. Example: Germany (2024 50k BTC sale); Bhutan (about 13,000 down to 525 BTC). |
 | `no_position` | No verified holdings and no public policy process. Default for non-listed states. |
 
@@ -112,11 +112,11 @@ The canonical schema is in `data/schema.json` (JSON Schema Draft 2020-12). Each 
 - `tier` — Computed from holdings (see §4).
 - `framework` — Brief description of the holding framework, if any (e.g., `"Strategic Bitcoin Reserve, ordered on 6 March 2025"`).
 - `as_of` — ISO-8601 date of the most recent primary-source confirmation of the holdings figure.
-- `sources` — Array of `{label, url, type}` (type ∈ {`primary`, `secondary`}).
+- `sources` — Array of `{label, url, type}` (type ∈ {`primary`, `secondary`, `context`}; `context` is an official paper that supports the words of the row but does not state its figure).
 - `notes` — Free-text explanatory notes.
 - `status_history` — Array of `{status, started_at, ended_at, note}` for state transitions.
 
-Events live in `data/events.json` as `{date, country_code, headline, source, type}` where `type ∈ {announcement, legislation, executive_order, seizure, sale, exploration}`.
+Events live in `data/events.json` as `{date, country_code, headline, source, type}` where `type ∈ {announcement, legislation, executive_order, seizure, sale, exploration, status}`; `status` is a dated development, such as a court ruling or a new count, that is none of the others.
 
 ---
 

@@ -1,7 +1,7 @@
 # Sovereign record — corrections log
 
 The sovereign record (`data/sovereigns.json`) had no corrections route of its own, so its corrections are logged
-here, newest first. Frozen snapshots (`data/sovereign-snapshots/`) are never edited: a correction lands in the live
+here, newest first. The frozen monthly snapshots at [coinbucha.com/sovereign-bitcoin/snapshots](https://coinbucha.com/sovereign-bitcoin/snapshots) are never edited: a correction lands in the live
 row and in the next monthly snapshot.
 
 ## 2026-12-25 — ten rows corrected, two states added, and no single total any more

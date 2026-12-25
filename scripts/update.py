@@ -24,7 +24,7 @@ import os
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -36,10 +36,10 @@ COINGECKO_URL = (
     "?ids=bitcoin&vs_currencies=usd,eur"
 )
 
-# [CB-SOVEREIGN-RECORD-CORRECTION] 2026-12-25: coins issued up to a block height, by the issue rule (50 BTC a block, halved every
-# 210,000 blocks). It replaces the fixed 19,850,000, which was about 280,000 too low in December 2026.
-NETWORK_FILE = REPO_ROOT / "data" / "network.json"
-DEFAULT_TOTAL_SUPPLY = 20_129_415  # height 981,412, 24 December 2026; used only when no height can be read
+# Coins issued, by the issue rule: 50 BTC a block, halved every 210,000 blocks. The block height is estimated from the
+# date: a known height plus 144 blocks a day. One day off moves the supply by about 450 BTC.
+ANCHOR_HEIGHT, ANCHOR_DATE = 981_533, date(2026, 12, 25)
+BLOCKS_PER_DAY = 144
 
 
 def issued_supply(height: int) -> int:
@@ -52,15 +52,10 @@ def issued_supply(height: int) -> int:
     return total // 10**8
 
 
-def current_supply(fallback) -> int:
-    """From the newest height scan_network.py wrote; the file's own last figure when there is none."""
-    try:
-        height = json.loads(NETWORK_FILE.read_text(encoding="utf-8")).get("difficulty_height")
-        if isinstance(height, int) and height > 900_000:
-            return issued_supply(height)
-    except (OSError, ValueError):
-        pass
-    return int(fallback or DEFAULT_TOTAL_SUPPLY)
+def current_supply(today: date) -> int:
+    """Coins issued by `today`, to the nearest thousand: an estimate, and shown as one."""
+    height = ANCHOR_HEIGHT + BLOCKS_PER_DAY * (today - ANCHOR_DATE).days
+    return round(issued_supply(height), -3)
 
 
 def fetch_btc_price() -> tuple[float, float]:
@@ -81,14 +76,14 @@ def fetch_btc_price() -> tuple[float, float]:
 
 
 def compute_source_quality(sources) -> str:
-    """Grade a row's provenance from its OWN citations (C-SOV-PROVENANCE).
+    """Grade a row's provenance from its OWN citations.
 
     "primary" iff at least one cited source is type "primary", else "secondary".
     No sources, or sources of unknown type, grade "secondary" — absence of
     evidence is never evidence of primacy.
 
-    This mirrors `sourceQuality()` in src/lib/entities.ts exactly; the field is
-    computed, never hand-authored, so it cannot drift from the sources array.
+    The field is computed, never hand-authored, so it cannot drift from the
+    sources array.
     Do NOT "upgrade" a row by re-sourcing a holding from an aggregator: §6 puts
     verification above recency, and a secondary reading dressed as primary is
     the defect this field exists to remove.
@@ -128,12 +123,11 @@ def main() -> int:
     data["meta"]["btc_price_eur"] = round(eur, 2)
     data["meta"]["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data["meta"]["methodology_version"] = METHODOLOGY_VERSION
-    data["meta"]["total_btc_supply"] = current_supply(data["meta"].get("total_btc_supply"))
+    data["meta"]["total_btc_supply"] = current_supply(datetime.now(timezone.utc).date())
 
     total_supply = float(data["meta"]["total_btc_supply"])
     for entry in data["sovereigns"]:
-        # [C-SOVEREIGN-CZ-ROW] 2026-11-25: a null holding is "held, quantity not published" (the
-        # source states a holding but no BTC figure) — blank is not zero. Its tier and derived
+        # A null holding means that no source supports a figure: blank is not zero. Its tier and derived
         # values stay null too; a 0 or an estimate from a dollar figure would be invented.
         if entry.get("holdings_btc") is None:
             entry["holdings_btc"] = None
