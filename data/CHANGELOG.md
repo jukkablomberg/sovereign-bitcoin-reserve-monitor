@@ -38,8 +38,8 @@ row and in the next monthly snapshot.
 - **Methodology.** (1) Coins a state owns and coins it seized are two sums and are never added up: 7,874 BTC owned as a
   reserve (one state), 370,590 BTC seized and held (four states). (2) `no_position` is shown as "No proven holding" and may
   carry a blank holding. (3) A source may be typed `context`: an official paper that supports the words but not the figure;
-  it does not raise `source_quality`. (4) Share of supply is counted on the coins issued at the last block height read, not on
-  a fixed 19,850,000. No status was added; the enum is unchanged.
+  it does not raise `source_quality`. (4) Share of supply is counted on the coins issued by that day, estimated from
+  the date by the issue rule, not on a fixed 19,850,000. No status was added; the enum is unchanged.
 - **The signal.** `sovereign_adoption` now carries `value` 7,874 (coins owned) and `extra.seized_btc` 370,590. The formula is
   unchanged. With five states and three plans it gives 78; it stood at 76. Without the two added states it would be 68. Past
   values are not rewritten.
