@@ -1,69 +1,129 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T08:45:08Z",
+    "generated_at": "2026-12-25T09:47:27Z",
     "methodology_version": "v0.1.0",
-    "btc_price_usd": 49860.0,
-    "btc_price_eur": 46554.0,
-    "total_btc_supply": 19850000
+    "btc_price_usd": 49629.0,
+    "btc_price_eur": 46338.0,
+    "total_btc_supply": 20129793
   },
   "sovereigns": [
     {
       "country_code": "US",
       "country_name": "United States",
-      "holdings_btc": 325000,
-      "status": "strategic_reserve",
+      "holdings_btc": 307000,
+      "status": "seized_held",
       "tier": 1,
-      "framework": "U.S. Strategic Bitcoin Reserve, formalized March 2026 via executive framework. Holdings comprise BTC previously seized under federal law-enforcement actions, transferred to Treasury and explicitly designated as a strategic reserve asset.",
-      "as_of": "2026-04-30",
+      "framework": "About 307,000 BTC sat in wallets that Arkham links to the U.S. government on 15 December 2026. This is a tracker's count: the government has published no total. It was about 328,000 in February; coins that left in October for Coinbase Prime and an unknown address may still be the government's. About 127,000 of the 307,000, from the Prince Group case, are seized and still in court. About 95,000 come from the 2016 Bitfinex theft; in January 2025 prosecutors asked a court to return them to the exchange. Some older coins are finally forfeited and belong to the state; we found no source that says how many. An order of 6 March 2025 sets up a Strategic Bitcoin Reserve for such coins. In July 2026 two departments still disagreed on who should run it.",
+      "as_of": "2026-12-15",
       "sources": [
         {
-          "label": "U.S. Strategic Bitcoin Reserve — Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/U.S._Strategic_Bitcoin_Reserve",
+          "label": "Who owns the most bitcoin, government table (15 December 2026) — Arkham",
+          "url": "https://arkm.com/research/who-owns-the-most-bitcoin-top-btc-holders-2026",
           "type": "secondary"
         },
         {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
+          "label": "Executive order of 6 March 2025: reserve filled with BTC that was finally forfeited (gives no amount) — White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/",
+          "type": "context"
+        },
+        {
+          "label": "Audit of the Assets Forfeiture Fund, FY 2025, note 22: 127,271 Bitcoin seized — Justice Department Inspector General",
+          "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-02/26-013.pdf",
+          "type": "context"
+        },
+        {
+          "label": "U.S. court rejects nine claims to 127,271 seized BTC (1 October 2026) — CryptoSlate",
+          "url": "https://cryptoslate.com/us-court-blocks-victims-from-127000-seized-bitcoin-and-petition-rules-are-blamed/",
           "type": "secondary"
         },
         {
-          "label": "Sygnum 2026 sovereign Bitcoin reserves — Cointelegraph",
-          "url": "https://cointelegraph.com/news/2026-sovereign-bitcoin-reserves-tradfi-tokenization-adoption-sygnum",
+          "label": "The 94,643 BTC of the Bitfinex theft (25 February 2026) — CryptoSlate",
+          "url": "https://cryptoslate.com/us-strategic-bitcoin-reserve-looks-massive-but-one-court-order-could-erase-94000-btc-overnight/",
+          "type": "secondary"
+        },
+        {
+          "label": "U.S. Strategic Bitcoin Reserve stalls as Treasury and Commerce battle for control (7 July 2026) — Bitcoin.com News",
+          "url": "https://news.bitcoin.com/strategic-bitcoin-reserve-treasury-commerce-turf-war/",
+          "type": "secondary"
+        },
+        {
+          "label": "U.S. government moves 264 BTC to Coinbase in Bitfinex restitution; says a court ordered the return in 2025 (6 October 2026) — Crypto Briefing",
+          "url": "https://cryptobriefing.com/us-government-bitcoin-coinbase-bitfinex-restitution/",
           "type": "secondary"
         }
       ],
-      "notes": "Range commonly cited as 325,000–328,000 BTC depending on attribution of recent transfers. Conservative low-end figure used here.",
+      "notes": "Corrected 2026-12-25: this row called 325,000 BTC a strategic reserve. The count was 328,372 in February 2026 (Arkham, via Bitcoin.com News) and around 325,000 in July (Cointelegraph, 14 July 2026). In October 2026 government wallets moved more than 12,267 BTC of the Bitfinex coins and other coins (Cointelegraph, 8 October 2026). Coins that leave a labelled wallet are not proven sold.",
       "status_history": [
         {
           "status": "seized_held",
           "started_at": "2013-10-01",
-          "ended_at": "2026-03-06",
-          "note": "Pre-formalization holdings from Silk Road and subsequent seizures."
-        },
-        {
-          "status": "strategic_reserve",
-          "started_at": "2026-03-06",
-          "note": "Formalized via executive framework."
+          "note": "Coins from the Silk Road case and later seizures. On 6 March 2025 an executive order set up a reserve for finally forfeited coins. In July 2026 Bloomberg reported that the Treasury and the Commerce Department were competing to run it (via Bitcoin.com News)."
         }
       ],
+      "source_quality": "secondary",
       "_derived": {
-        "usd_value": 16204500000.0,
-        "eur_value": 15130050000.0,
-        "pct_of_supply": 1.6373
+        "usd_value": 15236103000.0,
+        "eur_value": 14225766000.0,
+        "pct_of_supply": 1.5251
+      }
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "holdings_btc": 61000,
+      "status": "seized_held",
+      "tier": 2,
+      "framework": "Over 61,000 BTC from one fraud case, seized by the Metropolitan Police and frozen. Prosecutors ask the High Court to award the coins to the State; thousands of victims in China claim a share. In October 2026 the court ruled that Chinese law decides those claims. It has not ruled on who owns the coins.",
+      "as_of": "2026-10-16",
+      "sources": [
+        {
+          "label": "Annual Report and Accounts 2025-26, case study: 61,000 Bitcoin recovered, civil recovery before the High Court — Crown Prosecution Service",
+          "url": "https://www.cps.gov.uk/node/29684",
+          "type": "primary"
+        },
+        {
+          "label": "DPP v Qian [2026] EWHC 2509 (KB): Chinese law to govern the victims' claims (16 October 2026) — CMS",
+          "url": "https://cms.law/en/gbr/legal-updates/dpp-v-qian-chinese-law-to-govern-victims-claims-to-61-000-bitcoin-seized-in-london",
+          "type": "secondary"
+        },
+        {
+          "label": "Court rules that Chinese law applies to 61,000 BTC claims; claimants plan to appeal (13 October 2026) — Cointelegraph",
+          "url": "https://cointelegraph.com/news/uk-court-chinese-law-61k-bitcoin-fraud-victims",
+          "type": "secondary"
+        }
+      ],
+      "notes": "Corrected 2026-12-25: this row named HMRC as holder; no source does. The figure covers this one case. Arkham counts 61,245 BTC in wallets linked to the UK (15 December 2026); we do not know what the other 245 are.",
+      "status_history": [
+        {
+          "status": "seized_held",
+          "started_at": "2018-08-01",
+          "note": "Devices with the keys were seized in 2018 and 2024."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": 3027369000.0,
+        "eur_value": 2826618000.0,
+        "pct_of_supply": 0.303
       }
     },
     {
       "country_code": "SV",
       "country_name": "El Salvador",
-      "holdings_btc": 7565,
+      "holdings_btc": 7874,
       "status": "strategic_reserve",
       "tier": 2,
-      "framework": "Bitcoin Law (2021); explicit national strategic-reserve framework. Accumulation continues under public 'one BTC per day' policy with periodic top-ups.",
-      "as_of": "2026-02-15",
+      "framework": "7,874 BTC in the 20 addresses that the National Bitcoin Office publishes. About one coin a day is added. The IMF says the coins added since June 2025 were private gifts, not bought with public money.",
+      "as_of": "2026-12-23",
       "sources": [
         {
-          "label": "El Salvador's Bitcoin Reserve Hits 7,565 BTC — MEXC News",
-          "url": "https://www.mexc.com/news/733255",
+          "label": "Treasury wallet, 20 published addresses (ONBTC) — National Bitcoin Office, bitcoin.gob.sv",
+          "url": "https://bitcoin.gob.sv/",
+          "type": "primary"
+        },
+        {
+          "label": "IMF: no public funds used for bitcoin added since June 2025 (4 September 2026) — Cointelegraph",
+          "url": "https://cointelegraph.com/news/el-salvador-bitcoin-private-donations-imf",
           "type": "secondary"
         },
         {
@@ -72,51 +132,108 @@
           "type": "secondary"
         }
       ],
-      "notes": "First country to formally adopt Bitcoin as legal tender and as a sovereign reserve asset.",
+      "notes": "Read 2026-12-24 14:59 UTC at bitcoin.gob.sv/api/v1/wallet/ONBTC: 20 addresses, 7,874.37429731 BTC, last incoming payment 2026-12-23 21:18 UTC; rounded to 7,874 per §7. Earlier readings from the same page: 7,861 (2026-12-10), 7,739 (2026-08-10). The government calls the additions purchases; the IMF calls them gifts.",
       "status_history": [
         {
           "status": "strategic_reserve",
           "started_at": "2021-09-07"
         }
       ],
+      "source_quality": "primary",
       "_derived": {
-        "usd_value": 377190900.0,
-        "eur_value": 352181010.0,
-        "pct_of_supply": 0.0381
+        "usd_value": 390778746.0,
+        "eur_value": 364865412.0,
+        "pct_of_supply": 0.0391
+      }
+    },
+    {
+      "country_code": "IE",
+      "country_name": "Ireland",
+      "holdings_btc": 2500,
+      "status": "seized_held",
+      "tier": 3,
+      "framework": "2,500 BTC seized in 2026 as the proceeds of crime by the Criminal Assets Bureau, with decryption help from Europol: its own count of 21 October. On 9 December another 500 BTC left a wallet that the press links to the same case. The Bureau has published nothing on it, so it is not in the figure. The Bureau has not said whether any coins were sold, or whether a court has already given them to the State.",
+      "as_of": "2026-10-21",
+      "sources": [
+        {
+          "label": "CAB – Further BTC Seizure: a total of 2500 BTC in 2026 (21 October 2026) — Criminal Assets Bureau",
+          "url": "https://www.cab.ie/cab-further-btc-seizure/",
+          "type": "primary"
+        },
+        {
+          "label": "CAB – BTC Seizure: a total of 1500 BTC in 2026 (2 July 2026) — Criminal Assets Bureau",
+          "url": "https://www.cab.ie/cab-btc-seizure/",
+          "type": "primary"
+        },
+        {
+          "label": "Irish authorities seize another 500 Bitcoin (3 July 2026) — Cointelegraph",
+          "url": "https://cointelegraph.com/news/irish-authorities-recover-500-bitcoin-criminal-proceeds",
+          "type": "secondary"
+        },
+        {
+          "label": "Ireland reportedly moves 500 Bitcoin from seized drug stash to Coinbase Prime (9 December 2026) — Crypto Briefing",
+          "url": "https://cryptobriefing.com/ireland-moves-500-bitcoin-coinbase-prime",
+          "type": "secondary"
+        }
+      ],
+      "notes": "Added 2026-12-25. The press links the coins to one convicted drug dealer who once held about 6,000 BTC; the Bureau's releases do not name the case. Read 2026-12-25: the wallet of 9 December (1FipEY2YzuCFQ1pt3Bo1dVoUPWGvBju6xW) sent its 500 BTC at 12:04 UTC, block 979,420; the press reports that all six lots of 2026 went to Coinbase Prime. The Bureau's news page has nothing on bitcoin after 21 October.",
+      "status_history": [
+        {
+          "status": "seized_held",
+          "started_at": "2026-03-24",
+          "note": "First 500 BTC, 24 March 2026 (RTÉ)."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": 124072500.0,
+        "eur_value": 115845000.0,
+        "pct_of_supply": 0.0124
       }
     },
     {
       "country_code": "BT",
       "country_name": "Bhutan",
-      "holdings_btc": 3654,
+      "holdings_btc": 525,
       "status": "divested",
       "tier": 3,
-      "framework": "Holdings derived from state-operated Bitcoin mining via hydroelectric capacity. Held by Druk Holding & Investments. Materially reduced from ~13,000 BTC peak in 2024–2025 to current level by April 2026.",
-      "as_of": "2026-04-30",
+      "framework": "About 525 BTC in wallets that Arkham links to Bhutan's state holding company, on 15 December 2026, down from about 13,000 in late 2024. The coins were mined with hydropower. This is a tracker's reading, not a statement by Bhutan: the head of the state holding company said in May 2026 that he did not recall the last sale.",
+      "as_of": "2026-12-15",
       "sources": [
         {
-          "label": "Bhutan quietly moves $42M in Bitcoin in 2026 — Cryptopolitan",
-          "url": "https://www.cryptopolitan.com/bhutan-quietly-moves-42m-in-bitcoin-in-2026/",
+          "label": "Who owns the most bitcoin, government table (15 December 2026) — Arkham",
+          "url": "https://arkm.com/research/who-owns-the-most-bitcoin-top-btc-holders-2026",
+          "type": "secondary"
+        },
+        {
+          "label": "Head of the state holding company on claims of bitcoin sales (16 May 2026) — CoinGape, quoting CoinDesk",
+          "url": "https://coingape.com/bhutan-official-speaks-up-on-claims-of-selling-1-billion-in-bitcoin/",
+          "type": "secondary"
+        },
+        {
+          "label": "Bhutan pledges up to 10,000 BTC to Gelephu Mindfulness City (17 December 2025) — Decrypt",
+          "url": "https://decrypt.co/352685/bhutan-pledges-10000-bitcoin-worth-1b-fund-mindfulness-city",
+          "type": "secondary"
+        },
+        {
+          "label": "Bhutan offloads a further $23M in Bitcoin: 3,654 BTC left (9 April 2026) — Cointelegraph",
+          "url": "https://cointelegraph.com/news/bhutan-offloads-a-further-23m-bitcoin",
           "type": "secondary"
         }
       ],
-      "notes": "Bhutan's path is energy-monetization, not strategic-reserve. Often miscategorized; tracked here as a counter-example for any state considering reserves.",
+      "notes": "Corrected 2026-12-25: this row stood at 3,654 BTC, Arkham's count of 9 April 2026, beside a link that did not print it. Coins that left labelled wallets are not proven sold. In December 2025 the state said it would commit up to 10,000 BTC to a new city and not sell them.",
       "status_history": [
         {
-          "status": "strategic_reserve",
-          "started_at": "2024-01-01",
-          "ended_at": "2026-04-30",
-          "note": "Reclassified as 'divested' after large net sales in early 2026."
-        },
-        {
           "status": "divested",
-          "started_at": "2026-04-30"
+          "started_at": "2026-04-30",
+          "note": "Most of the coins have left the wallets Arkham labels. Before that the coins were mined and held by Druk Holding & Investments; this record called them a strategic reserve until 2026-12-25, and we found no source for that."
         }
       ],
+      "source_quality": "secondary",
       "_derived": {
-        "usd_value": 182188440.0,
-        "eur_value": 170108316.0,
-        "pct_of_supply": 0.0184
+        "usd_value": 26055225.0,
+        "eur_value": 24327450.0,
+        "pct_of_supply": 0.0026
       }
     },
     {
@@ -125,9 +242,14 @@
       "holdings_btc": 90,
       "status": "seized_held",
       "tier": 4,
-      "framework": "Holdings comprise BTC seized in narcotics-trafficking and money-laundering criminal proceedings, held by Finnish Customs (Tulli) and the National Bureau of Investigation (KRP). No public strategic-reserve framework; no treasury designation. Sammallahti and Paasi (Kokoomus MPs) publicly proposed a strategic-reserve framework in May 2026.",
-      "as_of": "2026-05-15",
+      "framework": "About 90 BTC held by Finnish Customs in July 2022, after it sold just under 1,890. The rest was to be sold too, once a court ruling was final. We have found no newer count. Two members of parliament proposed a state bitcoin reserve in May 2026.",
+      "as_of": "2022-07-21",
       "sources": [
+        {
+          "label": "Finnish Customs sells off €46.5m in seized cryptocurrency (21 July 2022) — Yle",
+          "url": "https://yle.fi/news/3-12545017",
+          "type": "secondary"
+        },
         {
           "label": "Finland Government Bitcoin Holdings — Bitbo",
           "url": "https://bitbo.io/treasuries/finland/",
@@ -139,223 +261,301 @@
           "type": "secondary"
         }
       ],
-      "notes": "Reserve-framework proposal pending. Whitepaper (publishing 23 May 2026) proposes a 5-year ~0.5%-of-state-assets accumulation path (~6,000 BTC).",
+      "notes": "Corrected 2026-12-25: this row dated the 90 BTC May 2026 and named the National Bureau of Investigation as a second holder; the sources name Customs only and date the count July 2022. The coins came from drug and doping cases; most date from 2016.",
       "status_history": [
         {
           "status": "seized_held",
-          "started_at": "2018-01-01"
+          "started_at": "2016-01-01",
+          "note": "Most of the coins date from 2016, when Customs seized 1,666 BTC in one drug case (Yle)."
         }
       ],
+      "source_quality": "secondary",
       "_derived": {
-        "usd_value": 4487400.0,
-        "eur_value": 4189860.0,
-        "pct_of_supply": 0.0005
-      }
-    },
-    {
-      "country_code": "PK",
-      "country_name": "Pakistan",
-      "holdings_btc": 0,
-      "status": "announced_not_yet_held",
-      "tier": 5,
-      "framework": "Government of Pakistan publicly announced creation of a Strategic Bitcoin Reserve in 2026. Holdings have not yet been publicly verified.",
-      "as_of": "2026-05-01",
-      "sources": [
-        {
-          "label": "Bitcoin Adoption & Regulation: BTC's 2026 Future — Cryptollia",
-          "url": "https://cryptollia.com/articles/bitcoins-sovereign-embrace-nation-state-adoption-regulatory-clarity-2026-trajectory",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Awaiting first verified holdings disclosure.",
-      "status_history": [
-        {
-          "status": "announced_not_yet_held",
-          "started_at": "2026-04-01"
-        }
-      ],
-      "_derived": {
-        "usd_value": 0.0,
-        "eur_value": 0.0,
-        "pct_of_supply": 0.0
-      }
-    },
-    {
-      "country_code": "BR",
-      "country_name": "Brazil",
-      "holdings_btc": 0,
-      "status": "legislation_proposed",
-      "tier": 5,
-      "framework": "RESBit (Reserva Estratégica de Bitcoin) bill reintroduced in Brazilian Congress in February 2026. Proposes federal accumulation of up to 1,000,000 BTC over 5 years (≈5% of total supply).",
-      "as_of": "2026-02-15",
-      "sources": [
-        {
-          "label": "Sygnum 2026 sovereign Bitcoin reserves — Cointelegraph",
-          "url": "https://cointelegraph.com/news/2026-sovereign-bitcoin-reserves-tradfi-tokenization-adoption-sygnum",
-          "type": "secondary"
-        },
-        {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Most concrete sovereign-Bitcoin bill text in existence as of May 2026. The Sovereign Monitor tracks RESBit's legislative progress as a leading indicator.",
-      "status_history": [
-        {
-          "status": "legislation_proposed",
-          "started_at": "2026-02-01"
-        }
-      ],
-      "_derived": {
-        "usd_value": 0.0,
-        "eur_value": 0.0,
-        "pct_of_supply": 0.0
-      }
-    },
-    {
-      "country_code": "CZ",
-      "country_name": "Czech Republic",
-      "holdings_btc": 0,
-      "status": "exploring",
-      "tier": 5,
-      "framework": "Czech National Bank (ČNB) Governor Aleš Michl publicly discussed Bitcoin as a potential reserve diversifier in 2025 remarks. No bill filed; no treasury position taken.",
-      "as_of": "2025-12-31",
-      "sources": [
-        {
-          "label": "Sygnum 2026 sovereign Bitcoin reserves — Cointelegraph",
-          "url": "https://cointelegraph.com/news/2026-sovereign-bitcoin-reserves-tradfi-tokenization-adoption-sygnum",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Closest live European peer to the Finnish reserve proposal.",
-      "status_history": [
-        {
-          "status": "exploring",
-          "started_at": "2025-01-01"
-        }
-      ],
-      "_derived": {
-        "usd_value": 0.0,
-        "eur_value": 0.0,
-        "pct_of_supply": 0.0
-      }
-    },
-    {
-      "country_code": "DE",
-      "country_name": "Germany",
-      "holdings_btc": 0,
-      "status": "divested",
-      "tier": 5,
-      "framework": "German Federal Criminal Police Office (BKA) sold approximately 50,000 BTC seized from Movie2K case in mid-2024. No subsequent reserve framework adopted.",
-      "as_of": "2024-07-15",
-      "sources": [
-        {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Historical example of a state divesting seized BTC prior to the 2025–2026 sovereign-reserve wave.",
-      "status_history": [
-        {
-          "status": "seized_held",
-          "started_at": "2023-01-01",
-          "ended_at": "2024-07-15"
-        },
-        {
-          "status": "divested",
-          "started_at": "2024-07-15"
-        }
-      ],
-      "_derived": {
-        "usd_value": 0.0,
-        "eur_value": 0.0,
-        "pct_of_supply": 0.0
-      }
-    },
-    {
-      "country_code": "UA",
-      "country_name": "Ukraine",
-      "holdings_btc": 46351,
-      "status": "seized_held",
-      "tier": 2,
-      "framework": "Holdings comprise BTC under control of state agencies; mix of donations to the war effort and seizures. No formal strategic-reserve framework.",
-      "as_of": "2024-12-31",
-      "sources": [
-        {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Holdings figure widely cited but subject to wartime classification uncertainty.",
-      "status_history": [
-        {
-          "status": "seized_held",
-          "started_at": "2022-02-24"
-        }
-      ],
-      "_derived": {
-        "usd_value": 2311060860.0,
-        "eur_value": 2157824454.0,
-        "pct_of_supply": 0.2335
-      }
-    },
-    {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "holdings_btc": 61000,
-      "status": "seized_held",
-      "tier": 2,
-      "framework": "Holdings comprise BTC seized by UK law-enforcement (notably ~61,000 BTC seized in 2018 from a single Chinese money-laundering case). Held by HMRC / Crown Prosecution Service pending forfeiture proceedings. No strategic-reserve framework.",
-      "as_of": "2024-10-30",
-      "sources": [
-        {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
-          "type": "secondary"
-        }
-      ],
-      "notes": "Status could shift to 'strategic_reserve' or 'divested' depending on outcome of forfeiture proceedings.",
-      "status_history": [
-        {
-          "status": "seized_held",
-          "started_at": "2018-08-01"
-        }
-      ],
-      "_derived": {
-        "usd_value": 3041460000.0,
-        "eur_value": 2839794000.0,
-        "pct_of_supply": 0.3073
+        "usd_value": 4466610.0,
+        "eur_value": 4170420.0,
+        "pct_of_supply": 0.0004
       }
     },
     {
       "country_code": "CN",
       "country_name": "China",
-      "holdings_btc": 190000,
-      "status": "seized_held",
-      "tier": 1,
-      "framework": "Holdings comprise BTC seized in PlusToken and related fraud cases. Held by Chinese state agencies. No public strategic-reserve framework and no recent on-chain confirmation; figure is a widely cited estimate.",
-      "as_of": "2024-12-31",
+      "holdings_btc": null,
+      "status": "no_position",
+      "tier": null,
+      "framework": "No figure. About 195,000 BTC were seized in the PlusToken case, closed by a final judgment in November 2020. The judgment, as reported, speaks of a sale through a Beijing firm and of money for the state treasury. Whether the state still holds any of it is not known.",
+      "as_of": "2020-11-26",
       "sources": [
         {
-          "label": "National Crypto Reserves Tracker — CCN",
-          "url": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/",
+          "label": "Has the Chinese government sold the 190,000 bitcoins it held? (9 July 2024) — Wu Blockchain, on the court's judgment",
+          "url": "https://wublock.substack.com/p/has-the-chinese-government-sold-the",
+          "type": "secondary"
+        },
+        {
+          "label": "Who owns the most bitcoin, government table (15 December 2026) — Arkham",
+          "url": "https://arkm.com/research/who-owns-the-most-bitcoin-top-btc-holders-2026",
           "type": "secondary"
         }
       ],
-      "notes": "Highest-uncertainty data point in the Monitor. Treat as estimate, not verified.",
+      "notes": "Corrected 2026-12-25: this row stood at 190,000 BTC, seized and held. Arkham itself writes that it is unclear whether China still holds the coins. We read the judgment through Wu Blockchain, not in the original. Other lists still print 190,000 to 194,000.",
       "status_history": [
         {
           "status": "seized_held",
-          "started_at": "2019-07-01"
+          "started_at": "2019-07-01",
+          "ended_at": "2020-11-26",
+          "note": "PlusToken coins seized during the investigation; final judgment 26 November 2020."
+        },
+        {
+          "status": "no_position",
+          "started_at": "2020-11-26",
+          "note": "No proof either way since the judgment."
         }
       ],
+      "source_quality": "secondary",
       "_derived": {
-        "usd_value": 9473400000.0,
-        "eur_value": 8845260000.0,
-        "pct_of_supply": 0.9572
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "holdings_btc": null,
+      "status": "no_position",
+      "tier": null,
+      "framework": "No figure for the state. The 46,351 BTC in many lists is the sum of what Ukrainian officials declared as their own for 2020. One of them withdrew 18,000 BTC of it as a mistake two days after the sum was published.",
+      "as_of": "2021-04-09",
+      "sources": [
+        {
+          "label": "46 351 біткоін задекларували посадовці (7 April 2021) — Opendatabot, from the state register of declarations",
+          "url": "https://opendatabot.ua/analytics/bitcoin-2021",
+          "type": "secondary"
+        },
+        {
+          "label": "Ukrainian deputy retracts 18,000 BTC cited in his declaration (9 April 2021) — ForkLog",
+          "url": "https://forklog.com/en/ukrainian-deputy-retracts-18000-btc-cited-in-his-declaration/",
+          "type": "secondary"
+        },
+        {
+          "label": "Cryptocurrency declaration: amounts and detected violations (25 August 2025; no state holding) — National Agency on Corruption Prevention",
+          "url": "https://nazk.gov.ua/en/news/cryptocurrency-declaration-amounts-and-detected-violations",
+          "type": "context"
+        },
+        {
+          "label": "Seized cryptocurrency was sold in Ukraine for the first time; the agency names no coins (16 December 2026) — UA.NEWS",
+          "url": "https://ua.news/en/ukraine/v-ukrayini-vpershe-prodali-areshtovanu-kriptovaliutu",
+          "type": "context"
+        }
+      ],
+      "notes": "Corrected 2026-12-25: this row stood at 46,351 BTC, seized and held. No source shows that the state owned or held these coins. The anti-corruption agency says the commonest fault in such declarations is that the coins cannot be shown to exist. The state's asset agency sold seized crypto for the first time in December 2026 and did not say which coins (UA.NEWS, 16 December 2026). The one transfer to it that we found is 8.3 million USDT of June 2026, not bitcoin.",
+      "status_history": [
+        {
+          "status": "no_position",
+          "started_at": "2021-04-07",
+          "note": "No state holding was ever shown. Until 2026-12-25 this record wrongly listed officials' own coins as the state's."
+        }
+      ],
+      "source_quality": "secondary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "DE",
+      "country_name": "Germany",
+      "holdings_btc": null,
+      "status": "divested",
+      "tier": null,
+      "framework": "Saxony's prosecutors sold about 49,858 BTC from the Movie2K case between 19 June and 12 July 2024, for 2.64 billion euro, with help from the Federal Criminal Police Office. That office secures other coins too: 3,564 BTC in 2023 alone, by the federal government's own answer. What is left has not been published.",
+      "as_of": "2024-07-16",
+      "sources": [
+        {
+          "label": "Notveräußerung von fast 50.000 Bitcoins abgeschlossen (16 July 2024) — Generalstaatsanwaltschaft Dresden",
+          "url": "https://medienservice.sachsen.de/medien/news/1077662/download_pdf",
+          "type": "primary"
+        },
+        {
+          "label": "Answer of the federal government on seized crypto, Drucksache 20/12874 (9 September 2024) — Deutscher Bundestag",
+          "url": "https://dserver.bundestag.de/btd/20/128/2012874.pdf",
+          "type": "primary"
+        }
+      ],
+      "notes": "Corrected 2026-12-25: this row said the Federal Criminal Police sold the coins and put the holding at 0. Secured by that police: 5.39 BTC in 2020, 6.68 in 2021, 545.96 in 2022, 3,564.48 in 2023; customs about 27 since 2019. Confiscated coins go to the states (Länder), which have not published counts.",
+      "status_history": [
+        {
+          "status": "seized_held",
+          "started_at": "2024-01-16",
+          "ended_at": "2024-07-12",
+          "note": "About 49,858 BTC handed over on 16 January 2024."
+        },
+        {
+          "status": "divested",
+          "started_at": "2024-07-12",
+          "note": "The Movie2K coins were sold. Other seized coins: no figure."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "CZ",
+      "country_name": "Czech Republic",
+      "holdings_btc": null,
+      "status": "held_outside_reserves",
+      "tier": null,
+      "framework": "The Czech National Bank (ČNB) bought digital assets for the first time on the Bank Board's approval of 30 October 2025: a USD 1 million test portfolio of bitcoin, a USD stablecoin and a tokenised deposit, bought outside its existing international reserves and not to be actively increased (ČNB press release, 13 November 2025). The release does not state the bitcoin quantity.",
+      "as_of": "2025-11-13",
+      "sources": [
+        {
+          "label": "ČNB press release, 13 Nov 2025 — The CNB creates a test portfolio of digital assets",
+          "url": "https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/",
+          "type": "primary"
+        },
+        {
+          "label": "ČNB tisková zpráva, 13. 11. 2025 — ČNB vytvořila testovací portfolio digitálních aktiv",
+          "url": "https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/",
+          "type": "primary"
+        },
+        {
+          "label": "Czech central bank marks one year of bitcoin test, size still unknown (25 November 2026) — Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/130932/czech-central-bank-marks-one-year-of-bitcoin-test-holdings-with-size-and-value-still-unknown",
+          "type": "secondary"
+        }
+      ],
+      "notes": "A year later the bank still does not say how many coins it holds (Digital Today, 25 November 2026). In February 2026 it said its board had decided not to put currency reserves into bitcoin at this time.",
+      "status_history": [
+        {
+          "status": "exploring",
+          "started_at": "2025-01-01",
+          "ended_at": "2025-11-13"
+        },
+        {
+          "status": "held_outside_reserves",
+          "started_at": "2025-11-13",
+          "note": "ČNB press release of 13 November 2025: the purchase was made outside the bank's existing international reserves."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "KZ",
+      "country_name": "Kazakhstan",
+      "holdings_btc": null,
+      "status": "announced_not_yet_held",
+      "tier": null,
+      "framework": "A state crypto reserve of 700 million dollars, set up in December 2025 and run by the central bank's investment arm. By the end of October 2026 about 190 million was invested: about 100 million in crypto funds and 90 million in cryptocurrencies and bitcoin exchange-traded funds. In September 2026 the government said that it had not yet bought bitcoin directly. No amount of bitcoin is published.",
+      "as_of": "2026-10-31",
+      "sources": [
+        {
+          "label": "About Creation of a State Crypto Reserve (30 September 2025) — National Bank of Kazakhstan",
+          "url": "https://nationalbank.kz/en/news/informacionnye-soobshcheniya/17926",
+          "type": "primary"
+        },
+        {
+          "label": "Kazakhstan's national crypto reserve reaches $700m; no direct investment in Bitcoin yet (15 September 2026) — Trend, quoting the government",
+          "url": "https://www.trend.az/casia/kazakhstan/4224345.html",
+          "type": "secondary"
+        },
+        {
+          "label": "Kazakhstan invests $190M as its $700M crypto reserve takes shape (10 November 2026) — crypto.news, on the bank's interview with Kazinform",
+          "url": "https://crypto.news/kazakhstan-crypto-reserve-190-million-funds-etfs/",
+          "type": "secondary"
+        }
+      ],
+      "notes": "Added 2026-12-25. One list gives 3,544 BTC; we found no official source for it.",
+      "status_history": [
+        {
+          "status": "announced_not_yet_held",
+          "started_at": "2025-09-30",
+          "note": "The National Bank said it was creating the reserve; the reserve was set up in December 2025."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "holdings_btc": null,
+      "status": "announced_not_yet_held",
+      "tier": null,
+      "framework": "The government's crypto adviser announced a state bitcoin reserve in Las Vegas at the end of May 2025, from coins already in state custody. In February 2026 he reported that these had moved into formal custody. No amount has been published.",
+      "as_of": "2026-08-28",
+      "sources": [
+        {
+          "label": "Pakistan unveils first govt-led Strategic Bitcoin Reserve (29 May 2025) — Dawn",
+          "url": "https://www.dawn.com/news/1914060",
+          "type": "secondary"
+        },
+        {
+          "label": "Pakistan's crypto chief makes the case for a national Bitcoin reserve (28 August 2026) — Crypto Briefing",
+          "url": "https://cryptobriefing.com/pakistan-strategic-bitcoin-reserve-pvara/",
+          "type": "secondary"
+        }
+      ],
+      "notes": "Corrected 2026-12-25: this row dated the announcement April 2026, from a page that no longer opens, and put the holding at 0.",
+      "status_history": [
+        {
+          "status": "announced_not_yet_held",
+          "started_at": "2025-05-29",
+          "note": "Date of the report."
+        }
+      ],
+      "source_quality": "secondary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
+      }
+    },
+    {
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "holdings_btc": null,
+      "status": "legislation_proposed",
+      "tier": null,
+      "framework": "Bill PL 4501/2024 for a state bitcoin reserve, filed on 25 November 2024. In February 2026 the committee's rapporteur proposed a text that aims for at least 1,000,000 BTC over five years and bars the sale of seized coins. On 8 April 2026 it was taken off the agenda. No vote has been held.",
+      "as_of": "2026-04-08",
+      "sources": [
+        {
+          "label": "PL 4501/2024, steps of the bill — Câmara dos Deputados, open data",
+          "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2471228/tramitacoes",
+          "type": "primary"
+        },
+        {
+          "label": "Rapporteur's text of 9 February 2026 (PRL 2 CDE) — Câmara dos Deputados",
+          "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079704",
+          "type": "primary"
+        }
+      ],
+      "notes": "Corrected 2026-12-25: this row said the bill was reintroduced in February 2026 and aimed for up to 1,000,000 BTC. It was never withdrawn, and the text says at least. Nothing here says whether the state holds any coins today.",
+      "status_history": [
+        {
+          "status": "legislation_proposed",
+          "started_at": "2024-11-25",
+          "note": "Bill filed. No entry in the record after 8 April 2026 (read 24 December 2026)."
+        }
+      ],
+      "source_quality": "primary",
+      "_derived": {
+        "usd_value": null,
+        "eur_value": null,
+        "pct_of_supply": null
       }
     }
   ]

@@ -54,15 +54,16 @@
           "type": "string"
         },
         "holdings_btc": {
-          "type": "integer",
+          "type": ["integer", "null"],
           "minimum": 0,
-          "description": "Current verified holdings in whole BTC."
+          "description": "Bitcoin the state owns, or has seized and still holds, in whole BTC, as the row's sources give it. null = no figure that a source supports: the state holds but does not say how much, or nobody has shown that it holds (blank is not zero; never an estimate from a currency figure). `status` says which."
         },
         "status": {
           "type": "string",
           "enum": [
             "strategic_reserve",
             "seized_held",
+            "held_outside_reserves",
             "announced_not_yet_held",
             "legislation_proposed",
             "exploring",
@@ -71,10 +72,10 @@
           ]
         },
         "tier": {
-          "type": "integer",
+          "type": ["integer", "null"],
           "minimum": 1,
           "maximum": 5,
-          "description": "Computed from holdings_btc; see methodology §4."
+          "description": "Computed from holdings_btc; see methodology §4. null when holdings_btc is null."
         },
         "framework": {
           "type": "string",
@@ -83,7 +84,12 @@
         "as_of": {
           "type": "string",
           "format": "date",
-          "description": "ISO-8601 date of the most recent primary-source confirmation."
+          "description": "ISO-8601 date of the most recent confirmation from the best available source; `source_quality` states which."
+        },
+        "source_quality": {
+          "type": "string",
+          "enum": ["primary", "secondary"],
+          "description": "Provenance grade of this row, DERIVED from `sources[].type`: `primary` iff at least one cited source is `type: \"primary\"`, otherwise `secondary`. Computed by scripts/update_prices.py on every refresh and recomputed by the API on every response — do not hand-edit, an asserted value will be overwritten. To make a row read `primary`, cite a primary source."
         },
         "sources": {
           "type": "array",
@@ -94,7 +100,7 @@
             "properties": {
               "label": { "type": "string" },
               "url": { "type": "string", "format": "uri" },
-              "type": { "type": "string", "enum": ["primary", "secondary"] }
+              "type": { "type": "string", "enum": ["primary", "secondary", "context"], "description": "primary = the state's own paper (or a court's or prosecutor's) that states the row's figure or, on a row with no figure, its facts; secondary = reported by others; context = an official paper that supports the words of the row but does not state its figure. Only `primary` counts for source_quality." }
             }
           }
         },

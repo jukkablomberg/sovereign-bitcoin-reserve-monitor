@@ -2,18 +2,20 @@
 
 > A live, open-sourced record of every sovereign state's Bitcoin holdings — tiered, sourced, and rendered.
 
-**Live dashboard:** [`monitoringroom.com/sovereign-bitcoin`](https://monitoringroom.com/sovereign-bitcoin)
+**Live dashboard:** [`coinbucha.com/sovereign-bitcoin`](https://coinbucha.com/sovereign-bitcoin)
 **Companion publication:** [Finnish Sovereign Bitcoin Whitepaper](https://github.com/jukkablomberg/finnish-bitcoin-reserve) (publishing 23 May 2026)
 **Maintainer:** [Jukka Blomberg](https://www.linkedin.com/in/jukkablomberg/)
 **License:** MIT
+
+> **Corrected on 25 December 2026.** Coins that a state owns and coins that it seized are counted apart now, and nothing is added up. Ten of eleven rows changed and two states were added; a figure we cannot stand behind is blank, not zero. What changed and why: `data/CHANGELOG.md`. The page is [coinbucha.com/sovereign-bitcoin](https://coinbucha.com/sovereign-bitcoin).
 
 ---
 
 ## Why this exists
 
-The sovereign Bitcoin map has stratified faster than any institutional reporting can keep up with. The US formalized a Strategic Bitcoin Reserve in March 2026; Brazil's Congress is debating a 1M-BTC bill (RESBit); Pakistan announced its own reserve; El Salvador continues to accumulate; Bhutan has materially divested. The Monitor exists to give policymakers, journalists, family offices, and researchers a single canonical reference for "where is the sovereign Bitcoin map today."
+The sovereign Bitcoin map has stratified faster than any institutional reporting can keep up with. The US ordered a Strategic Bitcoin Reserve in March 2025; Brazil's Congress is debating a 1M-BTC bill (RESBit); Pakistan announced its own reserve; El Salvador continues to accumulate; Bhutan has materially divested. The Monitor exists to give policymakers, journalists, family offices, and researchers a single canonical reference for "where is the sovereign Bitcoin map today."
 
-The methodology is public. The data is public. The scrapers are public. The rendered dashboard at [`monitoringroom.com/sovereign-bitcoin`](https://monitoringroom.com/sovereign-bitcoin) is a brand product, but the data layer is this repo. **Fork, deploy, extend — the only requirement is primary-source citations per [`methodology.md`](./methodology.md) §5.**
+The methodology is public. The data is public. The scrapers are public. The rendered dashboard at [`coinbucha.com/sovereign-bitcoin`](https://coinbucha.com/sovereign-bitcoin) is a brand product, but the data layer is this repo. **Fork, deploy, extend — the only requirement is primary-source citations per [`methodology.md`](./methodology.md) §5.**
 
 This is the third repo in the **Open-Source Consultancy** line, after [`corporate-bitcoin-treasury-memo`](https://github.com/jukkablomberg/corporate-bitcoin-treasury-memo) and the in-flight MiCA rule pack. Methodology in public; engagements stay private.
 
@@ -36,7 +38,7 @@ This is the third repo in the **Open-Source Consultancy** line, after [`corporat
 └── LICENSE                    # MIT
 ```
 
-The **rendered dashboard** lives at [`monitoringroom.com/sovereign-bitcoin`](https://monitoringroom.com/sovereign-bitcoin) and is deployed from a separate (private) website repo that auto-publishes to Vercel. The dashboard fetches data directly from this repo's `data/` directory via the GitHub raw URL — so the website and the data update independently, and **anyone forking this repo can build their own renderer against the same open data.**
+The **rendered dashboard** lives at [`coinbucha.com/sovereign-bitcoin`](https://coinbucha.com/sovereign-bitcoin) and is deployed from a separate (private) website repo that auto-publishes to Vercel. The dashboard and this repo carry the same record, and **anyone forking this repo can build their own renderer against the same open data.**
 
 ---
 
@@ -72,8 +74,8 @@ The script fetches BTC/USD and BTC/EUR from CoinGecko's free public endpoint, re
 
 ## Methodology in 60 seconds
 
-- **Status** — explicit policy taxonomy: `strategic_reserve`, `seized_held`, `announced_not_yet_held`, `legislation_proposed`, `exploring`, `divested`, `no_position`.
-- **Tier** — computed from current verified holdings (Tier 1 ≥ 100k BTC … Tier 5 = 0 BTC).
+- **Status** — explicit policy taxonomy: `strategic_reserve`, `seized_held`, `held_outside_reserves`, `announced_not_yet_held`, `legislation_proposed`, `exploring`, `divested`, `no_position`.
+- **Tier** — computed from current verified holdings (Tier 1 ≥ 100k BTC … Tier 4 ≥ 1 BTC; no figure, no tier).
 - **Source-graded** — every entry cites at least one source labeled `primary` or `secondary`. We do not use unverified Twitter posts or aggregator-of-aggregator references as primary.
 - **Refresh** — daily (price + derived fields) via scheduled GitHub Action. Holdings edits are event-driven and manual.
 
@@ -106,4 +108,3 @@ For corrections to existing data, please open an issue first describing the sour
 
 [MIT](./LICENSE). Use freely. Attribution appreciated but not required.
 
-If the Monitor is useful to your work — institutional research, policy analysis, family-office allocation work, or journalism — consider subscribing to the [weekly Sovereign Bitcoin Reserve briefing](https://monitoringroom.com/sovereign-bitcoin#capture). One email per week, Tuesday mornings, written by the maintainer.

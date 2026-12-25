@@ -8,46 +8,67 @@
       "source": "https://www.chainalysis.com/blog/bitcoin-strategic-reserves/"
     },
     {
-      "date": "2024-07-15",
+      "date": "2022-07-21",
+      "country_code": "FI",
+      "headline": "Finnish Customs sells just under 1,890 seized BTC and keeps about 90",
+      "type": "sale",
+      "source": "https://yle.fi/news/3-12545017"
+    },
+    {
+      "date": "2024-07-12",
       "country_code": "DE",
-      "headline": "Germany sells ~50,000 BTC seized from Movie2K case",
+      "headline": "Saxony's prosecutors finish the sale of about 49,858 BTC from the Movie2K case",
       "type": "sale",
-      "source": "https://www.ccn.com/education/crypto/national-crypto-reserves-tracker-countries-bitcoin-state-wealth/"
+      "source": "https://medienservice.sachsen.de/medien/news/1077662/download_pdf"
     },
     {
-      "date": "2025-12-31",
-      "country_code": "CZ",
-      "headline": "Czech National Bank Governor Aleš Michl publicly discusses Bitcoin as reserve diversifier",
-      "type": "exploration",
-      "source": "https://cointelegraph.com/news/2026-sovereign-bitcoin-reserves-tradfi-tokenization-adoption-sygnum"
-    },
-    {
-      "date": "2026-02-15",
+      "date": "2024-11-25",
       "country_code": "BR",
-      "headline": "Brazilian Congress reintroduces RESBit bill (target: 1M BTC over 5 years)",
+      "headline": "Bill PL 4501/2024 for a state bitcoin reserve is filed in Brazil's Chamber of Deputies",
       "type": "legislation",
-      "source": "https://cointelegraph.com/news/2026-sovereign-bitcoin-reserves-tradfi-tokenization-adoption-sygnum"
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2471228/tramitacoes"
     },
     {
-      "date": "2026-03-06",
+      "date": "2025-03-06",
       "country_code": "US",
-      "headline": "U.S. Strategic Bitcoin Reserve formalized via executive framework (~325,000 BTC)",
+      "headline": "Executive order calls for a U.S. Strategic Bitcoin Reserve of finally forfeited coins; no amount is given",
       "type": "executive_order",
-      "source": "https://en.wikipedia.org/wiki/U.S._Strategic_Bitcoin_Reserve"
+      "source": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/"
     },
     {
-      "date": "2026-04-01",
+      "date": "2025-05-29",
       "country_code": "PK",
-      "headline": "Pakistan announces creation of a Strategic Bitcoin Reserve",
+      "headline": "Pakistan announces a state bitcoin reserve from coins already in state custody; no amount is given",
       "type": "announcement",
-      "source": "https://cryptollia.com/articles/bitcoins-sovereign-embrace-nation-state-adoption-regulatory-clarity-2026-trajectory"
+      "source": "https://www.dawn.com/news/1914060"
     },
     {
-      "date": "2026-04-30",
-      "country_code": "BT",
-      "headline": "Bhutan holdings reduced from ~13,000 to ~3,654 BTC through 2025–2026 sales",
-      "type": "sale",
-      "source": "https://www.cryptopolitan.com/bhutan-quietly-moves-42m-in-bitcoin-in-2026/"
+      "date": "2025-10-14",
+      "country_code": "US",
+      "headline": "U.S. prosecutors ask a court for 127,271 BTC seized in the Prince Group case",
+      "type": "seizure",
+      "source": "https://www.justice.gov/opa/pr/chairman-prince-group-indicted-operating-cambodian-forced-labor-scam-compounds-engaged"
+    },
+    {
+      "date": "2025-11-13",
+      "country_code": "CZ",
+      "headline": "The Czech National Bank says it has bought bitcoin for a USD 1 million test portfolio",
+      "type": "announcement",
+      "source": "https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/"
+    },
+    {
+      "date": "2026-02-09",
+      "country_code": "BR",
+      "headline": "The rapporteur proposes a new text: at least 1,000,000 BTC over five years",
+      "type": "legislation",
+      "source": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079704"
+    },
+    {
+      "date": "2026-04-08",
+      "country_code": "BR",
+      "headline": "The bill is taken off the committee's agenda because the rapporteur is absent",
+      "type": "legislation",
+      "source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2471228/tramitacoes"
     },
     {
       "date": "2026-05-15",
@@ -62,6 +83,41 @@
       "headline": "Finnish Sovereign Bitcoin Whitepaper published (Jukka Blomberg)",
       "type": "exploration",
       "source": "https://github.com/jukkablomberg/finnish-bitcoin-reserve"
+    },
+    {
+      "date": "2026-07-06",
+      "country_code": "US",
+      "headline": "Bloomberg: US Strategic Bitcoin Reserve stalled — Treasury and Commerce dispute which department administers it; DOJ Office of Legal Counsel reviewing legally available options",
+      "type": "status",
+      "source": "https://news.bitcoin.com/strategic-bitcoin-reserve-treasury-commerce-turf-war/"
+    },
+    {
+      "date": "2026-10-12",
+      "country_code": "GB",
+      "headline": "London's High Court rules that Chinese law decides the victims' claims to 61,000 seized BTC",
+      "type": "status",
+      "source": "https://cointelegraph.com/news/uk-court-chinese-law-61k-bitcoin-fraud-victims"
+    },
+    {
+      "date": "2026-10-21",
+      "country_code": "IE",
+      "headline": "Ireland's Criminal Assets Bureau has seized 2,500 BTC in 2026",
+      "type": "seizure",
+      "source": "https://www.cab.ie/cab-further-btc-seizure/"
+    },
+    {
+      "date": "2026-12-09",
+      "country_code": "IE",
+      "headline": "Another 500 BTC leaves a wallet that the press links to Ireland's seized coins; the Criminal Assets Bureau has published nothing on it",
+      "type": "status",
+      "source": "https://cryptobriefing.com/ireland-moves-500-bitcoin-coinbase-prime"
+    },
+    {
+      "date": "2026-12-15",
+      "country_code": "BT",
+      "headline": "Arkham counts about 525 BTC in Bhutan's labelled wallets, down from about 13,000 in late 2024",
+      "type": "status",
+      "source": "https://arkm.com/research/who-owns-the-most-bitcoin-top-btc-holders-2026"
     }
   ]
 }
