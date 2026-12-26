@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T09:47:27Z",
+    "generated_at": "2026-12-26T08:21:47Z",
     "methodology_version": "v0.1.0",
-    "btc_price_usd": 49629.0,
-    "btc_price_eur": 46338.0,
-    "total_btc_supply": 20129793
+    "btc_price_usd": 49173.0,
+    "btc_price_eur": 45821.0,
+    "total_btc_supply": 20130000
   },
   "sovereigns": [
     {
@@ -62,8 +62,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 15236103000.0,
-        "eur_value": 14225766000.0,
+        "usd_value": 15096111000.0,
+        "eur_value": 14067047000.0,
         "pct_of_supply": 1.5251
       }
     },
@@ -102,8 +102,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 3027369000.0,
-        "eur_value": 2826618000.0,
+        "usd_value": 2999553000.0,
+        "eur_value": 2795081000.0,
         "pct_of_supply": 0.303
       }
     },
@@ -141,8 +141,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 390778746.0,
-        "eur_value": 364865412.0,
+        "usd_value": 387188202.0,
+        "eur_value": 360794554.0,
         "pct_of_supply": 0.0391
       }
     },
@@ -186,8 +186,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 124072500.0,
-        "eur_value": 115845000.0,
+        "usd_value": 122932500.0,
+        "eur_value": 114552500.0,
         "pct_of_supply": 0.0124
       }
     },
@@ -231,8 +231,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 26055225.0,
-        "eur_value": 24327450.0,
+        "usd_value": 25815825.0,
+        "eur_value": 24056025.0,
         "pct_of_supply": 0.0026
       }
     },
@@ -271,8 +271,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 4466610.0,
-        "eur_value": 4170420.0,
+        "usd_value": 4425570.0,
+        "eur_value": 4123890.0,
         "pct_of_supply": 0.0004
       }
     },
