@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T08:28:21Z",
+    "generated_at": "2026-12-28T09:30:51Z",
     "methodology_version": "v0.1.0",
-    "btc_price_usd": 49735.0,
-    "btc_price_eur": 46384.0,
+    "btc_price_usd": 48338.0,
+    "btc_price_eur": 45244.0,
     "total_btc_supply": 20131000
   },
   "sovereigns": [
@@ -62,8 +62,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 15268645000.0,
-        "eur_value": 14239888000.0,
+        "usd_value": 14839766000.0,
+        "eur_value": 13889908000.0,
         "pct_of_supply": 1.525
       }
     },
@@ -102,8 +102,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 3033835000.0,
-        "eur_value": 2829424000.0,
+        "usd_value": 2948618000.0,
+        "eur_value": 2759884000.0,
         "pct_of_supply": 0.303
       }
     },
@@ -141,8 +141,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 391613390.0,
-        "eur_value": 365227616.0,
+        "usd_value": 380613412.0,
+        "eur_value": 356251256.0,
         "pct_of_supply": 0.0391
       }
     },
@@ -186,8 +186,8 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 124337500.0,
-        "eur_value": 115960000.0,
+        "usd_value": 120845000.0,
+        "eur_value": 113110000.0,
         "pct_of_supply": 0.0124
       }
     },
@@ -231,8 +231,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 26110875.0,
-        "eur_value": 24351600.0,
+        "usd_value": 25377450.0,
+        "eur_value": 23753100.0,
         "pct_of_supply": 0.0026
       }
     },
@@ -271,8 +271,8 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 4476150.0,
-        "eur_value": 4174560.0,
+        "usd_value": 4350420.0,
+        "eur_value": 4071960.0,
         "pct_of_supply": 0.0004
       }
     },
