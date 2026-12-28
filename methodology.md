@@ -93,7 +93,7 @@ Each `holdings_btc` entry must cite at least one **primary** source and may cite
 
 The Monitor refreshes via two mechanisms:
 
-1. **Scheduled daily refresh** — `scripts/update.py` runs nightly via GitHub Action (UTC 02:00). The script (a) fetches current BTC price from CoinGecko's free public endpoint, (b) recomputes `usd_value`, `pct_of_supply`, and `tier`, (c) writes a new `data/sovereigns.json`, (d) commits the diff. **No holdings data is automatically scraped**; only price and computed fields are auto-updated, because automated scraping of holdings data from aggregators has high false-positive risk.
+1. **Scheduled daily refresh** — `scripts/update.py` runs nightly via GitHub Action (UTC 02:00). The script (a) recomputes `pct_of_supply` and `tier`, (b) writes a new `data/sovereigns.json`, (c) commits the diff. **No holdings data is automatically scraped**; only computed fields are auto-updated, because automated scraping of holdings data from aggregators has high false-positive risk.
 
 2. **Event-driven manual update** — when a primary-source event occurs (treasury announcement, executive order, bill filing, seizure, sale), the maintainer edits `data/sovereigns.json` and `data/events.json` directly and pushes. All such commits are signed and reference the primary source in the commit message.
 

@@ -8,7 +8,7 @@
   "properties": {
     "meta": {
       "type": "object",
-      "required": ["generated_at", "methodology_version", "btc_price_usd"],
+      "required": ["generated_at", "methodology_version"],
       "properties": {
         "generated_at": {
           "type": "string",
@@ -18,16 +18,6 @@
         "methodology_version": {
           "type": "string",
           "description": "Version of methodology.md against which this data was assembled."
-        },
-        "btc_price_usd": {
-          "type": "number",
-          "minimum": 0,
-          "description": "BTC/USD spot price at generation time (CoinGecko public API)."
-        },
-        "btc_price_eur": {
-          "type": "number",
-          "minimum": 0,
-          "description": "BTC/EUR spot price at generation time."
         },
         "total_btc_supply": {
           "type": "number",

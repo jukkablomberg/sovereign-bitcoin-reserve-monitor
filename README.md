@@ -31,7 +31,7 @@ This is the third repo in the **Open-Source Consultancy** line, after [`corporat
 │   ├── sovereigns.json        # Canonical holdings dataset
 │   └── events.json            # Timeline of material sovereign-BTC events
 ├── scripts/
-│   └── update.py              # Daily refresh script (price + derived fields)
+│   └── update.py              # Daily refresh script (derived fields)
 ├── .github/workflows/
 │   └── update.yml             # Daily scheduled refresh (02:00 UTC)
 ├── README.md                  # This file
@@ -54,13 +54,13 @@ cat data/sovereigns.json | python3 -m json.tool | less
 
 The same data is also live at `https://raw.githubusercontent.com/jukkablomberg/sovereign-bitcoin-reserve-monitor/main/data/sovereigns.json` and is refreshed daily by the GitHub Action below. Any static renderer (Vercel, Cloudflare Pages, Netlify, your own HTML) can fetch this URL directly — no build step required.
 
-### Refresh prices and derived fields
+### Refresh derived fields
 
 ```bash
 python3 scripts/update.py
 ```
 
-The script fetches BTC/USD and BTC/EUR from CoinGecko's free public endpoint, recomputes tier, USD value, EUR value, and percent-of-supply, then writes `data/sovereigns.json` atomically. **It does not auto-scrape holdings** — those edits are deliberate, primary-source-cited, and made by hand or via PR.
+The script recomputes tier and percent-of-supply, then writes `data/sovereigns.json` atomically. **It does not auto-scrape holdings** — those edits are deliberate, primary-source-cited, and made by hand or via PR.
 
 ### Add or correct a sovereign
 
@@ -77,7 +77,7 @@ The script fetches BTC/USD and BTC/EUR from CoinGecko's free public endpoint, re
 - **Status** — explicit policy taxonomy: `strategic_reserve`, `seized_held`, `held_outside_reserves`, `announced_not_yet_held`, `legislation_proposed`, `exploring`, `divested`, `no_position`.
 - **Tier** — computed from current verified holdings (Tier 1 ≥ 100k BTC … Tier 4 ≥ 1 BTC; no figure, no tier).
 - **Source-graded** — every entry cites at least one source labeled `primary` or `secondary`. We do not use unverified Twitter posts or aggregator-of-aggregator references as primary.
-- **Refresh** — daily (price + derived fields) via scheduled GitHub Action. Holdings edits are event-driven and manual.
+- **Refresh** — daily (derived fields) via scheduled GitHub Action. Holdings edits are event-driven and manual.
 
 Full methodology: [`methodology.md`](./methodology.md).
 

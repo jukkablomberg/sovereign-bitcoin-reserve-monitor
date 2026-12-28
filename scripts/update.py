@@ -3,11 +3,10 @@
 Sovereign Bitcoin Reserve Monitor — daily refresh script.
 
 Responsibility:
-    1. Fetch current BTC/USD and BTC/EUR price from CoinGecko (free public endpoint).
-    2. Re-read data/sovereigns.json (hand-curated holdings — do NOT auto-scrape).
-    3. Recompute tier, source_quality, derived USD/EUR values, and percent-of-supply.
-    4. Stamp a new generated_at timestamp.
-    5. Write data/sovereigns.json back atomically.
+    1. Re-read data/sovereigns.json (hand-curated holdings — do NOT auto-scrape).
+    2. Recompute tier, source_quality and percent-of-supply.
+    3. Stamp a new generated_at timestamp.
+    4. Write data/sovereigns.json back atomically.
 
 Run locally:
     python3 scripts/update.py
@@ -22,19 +21,12 @@ All holdings_btc figures must be edited by hand against primary sources.
 import json
 import os
 import sys
-import time
-import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = REPO_ROOT / "data" / "sovereigns.json"
 METHODOLOGY_VERSION = "v0.1.0"
-
-COINGECKO_URL = (
-    "https://api.coingecko.com/api/v3/simple/price"
-    "?ids=bitcoin&vs_currencies=usd,eur"
-)
 
 # Coins issued, by the issue rule: 50 BTC a block, halved every 210,000 blocks. The block height is estimated from the
 # date: a known height plus 144 blocks a day. One day off moves the supply by about 450 BTC.
@@ -56,23 +48,6 @@ def current_supply(today: date) -> int:
     """Coins issued by `today`, to the nearest thousand: an estimate, and shown as one."""
     height = ANCHOR_HEIGHT + BLOCKS_PER_DAY * (today - ANCHOR_DATE).days
     return round(issued_supply(height), -3)
-
-
-def fetch_btc_price() -> tuple[float, float]:
-    """Return (usd, eur) BTC price from CoinGecko. Falls back to last known values on failure."""
-    try:
-        req = urllib.request.Request(
-            COINGECKO_URL,
-            headers={"User-Agent": "sovereign-btc-monitor/0.1 (+https://github.com/jukkablomberg/sovereign-bitcoin-reserve-monitor)"},
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            payload = json.loads(resp.read())
-        usd = float(payload["bitcoin"]["usd"])
-        eur = float(payload["bitcoin"]["eur"])
-        return usd, eur
-    except Exception as exc:  # noqa: BLE001
-        print(f"[warn] CoinGecko fetch failed ({exc}); using last-known prices from file.", file=sys.stderr)
-        return None, None
 
 
 def compute_source_quality(sources) -> str:
@@ -111,16 +86,9 @@ def main() -> int:
     with DATA_FILE.open("r", encoding="utf-8") as fh:
         data = json.load(fh)
 
-    usd, eur = fetch_btc_price()
-    if usd is None:
-        usd = float(data.get("meta", {}).get("btc_price_usd") or 0)
-        eur = float(data.get("meta", {}).get("btc_price_eur") or 0)
-        if usd == 0:
-            print("[error] no fallback prices in existing data; aborting.", file=sys.stderr)
-            return 2
-
-    data["meta"]["btc_price_usd"] = round(usd, 2)
-    data["meta"]["btc_price_eur"] = round(eur, 2)
+    # No price and no currency value is kept: the price source does not allow its data to be passed on.
+    for key in ("btc_price_usd", "btc_price_eur"):
+        data["meta"].pop(key, None)
     data["meta"]["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     data["meta"]["methodology_version"] = METHODOLOGY_VERSION
     data["meta"]["total_btc_supply"] = current_supply(datetime.now(timezone.utc).date())
@@ -134,7 +102,7 @@ def main() -> int:
             entry["tier"] = None
             entry["source_quality"] = compute_source_quality(entry.get("sources"))
             entry.pop("_derived", None)
-            entry["_derived"] = {"usd_value": None, "eur_value": None, "pct_of_supply": None}
+            entry["_derived"] = {"pct_of_supply": None}
             continue
         holdings = int(entry["holdings_btc"])
         entry["tier"] = compute_tier(holdings)
@@ -143,8 +111,6 @@ def main() -> int:
         entry["source_quality"] = compute_source_quality(entry.get("sources"))
         # Derived (read-only) fields for the dashboard. Computed at every refresh.
         derived = {
-            "usd_value": round(holdings * usd, 2),
-            "eur_value": round(holdings * eur, 2),
             "pct_of_supply": round(100 * holdings / total_supply, 4) if total_supply else 0,
         }
         # Re-seat `_derived` as the last key so the computed block stays at the
@@ -163,7 +129,7 @@ def main() -> int:
     seized = sum(int(s["holdings_btc"]) for s in data["sovereigns"] if s.get("holdings_btc") and s["status"] == "seized_held")
     print(
         f"[ok] wrote {DATA_FILE.relative_to(REPO_ROOT)} — "
-        f"{n} sovereigns, {owned:,} BTC owned, {seized:,} BTC seized and held, BTC/USD {usd:,.0f}, BTC/EUR {eur:,.0f}"
+        f"{n} sovereigns, {owned:,} BTC owned, {seized:,} BTC seized and held"
     )
     return 0
 

@@ -2,7 +2,7 @@ name: Daily refresh
 
 on:
   schedule:
-    # 02:00 UTC daily — refreshes BTC price and derived fields.
+    # 02:00 UTC daily — refreshes the derived fields.
     - cron: "0 2 * * *"
   workflow_dispatch:
 
