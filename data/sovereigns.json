@@ -2,8 +2,6 @@
   "meta": {
     "generated_at": "2026-12-28T09:30:51Z",
     "methodology_version": "v0.1.0",
-    "btc_price_usd": 48338.0,
-    "btc_price_eur": 45244.0,
     "total_btc_supply": 20131000
   },
   "sovereigns": [
@@ -62,8 +60,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 14839766000.0,
-        "eur_value": 13889908000.0,
         "pct_of_supply": 1.525
       }
     },
@@ -102,8 +98,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 2948618000.0,
-        "eur_value": 2759884000.0,
         "pct_of_supply": 0.303
       }
     },
@@ -141,8 +135,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 380613412.0,
-        "eur_value": 356251256.0,
         "pct_of_supply": 0.0391
       }
     },
@@ -186,8 +178,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": 120845000.0,
-        "eur_value": 113110000.0,
         "pct_of_supply": 0.0124
       }
     },
@@ -231,8 +221,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 25377450.0,
-        "eur_value": 23753100.0,
         "pct_of_supply": 0.0026
       }
     },
@@ -271,8 +259,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": 4350420.0,
-        "eur_value": 4071960.0,
         "pct_of_supply": 0.0004
       }
     },
@@ -312,8 +298,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -357,8 +341,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -398,8 +380,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -443,8 +423,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -483,8 +461,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -518,8 +494,6 @@
       ],
       "source_quality": "secondary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     },
@@ -553,8 +527,6 @@
       ],
       "source_quality": "primary",
       "_derived": {
-        "usd_value": null,
-        "eur_value": null,
         "pct_of_supply": null
       }
     }
